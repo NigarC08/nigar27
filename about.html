@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d0e4f7">
+  <meta name="description" content="A little more about Nigar, her interests, and what she is learning.">
+  <title>Nigar | About</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="about-runner.js" defer></script>
+</head>
+<body class="page-about">
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Nigar Jafarli home">Nigar Jafarli</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="memories.html">Memories</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="about-main">
+    <section class="about-layout" aria-labelledby="about-title">
+      <div class="about-sidebar">
+        <h1 class="section-title" id="about-title"><span>About</span> Me</h1>
+        <span class="accent-line" aria-hidden="true"></span>
+        <ul class="interest-list" aria-label="My interests">
+          <li>Mathematics &amp; Logic</li>
+          <li>Python &amp; JS</li>
+          <li>Anime &amp; Retro Music</li>
+          <li>Drawing</li>
+        </ul>
+        <figure class="about-image">
+          <img src="images/image2.jpeg" alt="Nigar sitting with her laptop in a university lounge">
+        </figure>
+        <section class="skills-section" aria-labelledby="skills-title">
+          <h2 id="skills-title">Skills</h2>
+          <dl class="skills-list">
+            <div class="skill-row"><dt>Excel</dt><dd>Intermediate</dd></div>
+            <div class="skill-row"><dt>Programming</dt><dd>Basic Python</dd></div>
+            <div class="skill-row"><dt>Language</dt><dd>English (B2 level)</dd></div>
+          </dl>
+        </section>
+      </div>
+      <div class="about-copy-card">
+        <p>I am someone who enjoys discovering new things and exploring different interests. Outside my university life, I like watching anime and animated movies, listening to music, especially retro music, drawing, and spending time on things that inspire my creativity.</p>
+        <p>I have a basic knowledge of Python, and I want to improve my programming skills and learn more languages, such as Java and JavaScript. I enjoy solving problems, thinking logically, and finding creative solutions. This is one of the reasons why I find both mathematics and coding interesting and inspiring. I see them as opportunities to challenge myself, think differently, and turn ideas into reality.</p>
+        <p>For me, university life is not only about studying and achieving goals, but also about enjoying little moments, creating memories, and discovering new things.</p>
+      </div>
+    </section>
+
+    <section class="runner-section" aria-label="Three-lane runner game">
+      <div class="runner-shell" data-runner data-state="ready" tabindex="0" role="region" aria-label="Three-lane runner game">
+        <div class="runner-hud" aria-label="Game statistics">
+          <div class="runner-stat"><span>Score</span><strong data-runner-score>0</strong></div>
+          <div class="runner-stat"><span>Best</span><strong data-runner-best>0</strong></div>
+          <div class="runner-stat runner-lives-stat">
+            <span>Lives</span>
+            <strong class="runner-lives" data-runner-lives role="img" aria-label="3 of 3 lives remaining">
+              <span class="runner-heart is-full" data-life-heart aria-hidden="true">♥</span>
+              <span class="runner-heart is-full" data-life-heart aria-hidden="true">♥</span>
+              <span class="runner-heart is-full" data-life-heart aria-hidden="true">♥</span>
+            </strong>
+          </div>
+          <div class="runner-stat"><span>Unlocked Cards</span><strong data-runner-card-count>0 / 4</strong></div>
+          <button class="runner-sound" type="button" data-runner-sound aria-pressed="false" aria-label="Turn game sounds on">Sound off</button>
+          <button class="runner-pause" type="button" data-runner-pause disabled>Pause</button>
+        </div>
+
+        <div class="runner-stage">
+          <canvas class="runner-canvas" data-runner-canvas width="960" height="520" tabindex="0" role="img" aria-label="Three perspective lanes with a glowing visor runner marked with sigma, golden points, striped barriers, duck gates, and ERR blocks"></canvas>
+          <div class="runner-overlay" data-runner-overlay>
+            <div class="runner-overlay-card">
+              <p class="runner-overlay-kicker">THREE LANES · NO FINISH LINE</p>
+              <h3 data-runner-overlay-title>Ready to run?</h3>
+              <p data-runner-overlay-message>← → or A / D to change lanes · Space / ↑ / W to jump · ↓ / S to duck</p>
+              <p class="runner-overlay-stats" data-runner-overlay-stats hidden></p>
+              <div class="runner-overlay-actions">
+                <button class="runner-start-button" type="button" data-runner-start>Start run</button>
+                <button class="runner-restart-button" type="button" data-runner-restart hidden>Restart run</button>
+              </div>
+            </div>
+          </div>
+          <p class="runner-notification" data-runner-notification role="status" aria-live="polite" hidden></p>
+          <p class="runner-damage-alert" data-runner-damage-alert role="alert" aria-atomic="true" hidden></p>
+          <div class="runner-unlock-banner" data-runner-unlock-banner role="status" aria-live="polite" aria-atomic="true" hidden>
+            <span data-runner-unlock-label></span>
+          </div>
+        </div>
+
+        <div class="runner-controls" aria-label="Touch controls">
+          <button type="button" data-runner-action="left" aria-label="Move left"><span aria-hidden="true">←</span><small>Left</small></button>
+          <button type="button" data-runner-action="jump" aria-label="Jump"><span aria-hidden="true">↑</span><small>Jump</small></button>
+          <button type="button" data-runner-action="duck" aria-label="Duck" aria-pressed="false"><span aria-hidden="true">↓</span><small>Duck</small></button>
+          <button type="button" data-runner-action="right" aria-label="Move right"><span aria-hidden="true">→</span><small>Right</small></button>
+        </div>
+      </div>
+
+      <section class="runner-unlocked" aria-labelledby="runner-unlocked-title">
+        <div class="runner-unlocked-heading">
+          <h3 id="runner-unlocked-title">Unlocked Cards</h3>
+          <p>Collect nodes or cover distance to reveal each card.</p>
+        </div>
+        <div class="runner-card-grid">
+          <article class="runner-card is-locked" data-runner-card data-unlock-points="15" data-unlock-distance="450">
+            <span class="runner-card-state" data-runner-card-state>Locked · 15 points or 450 m</span>
+            <h4>Card 1</h4>
+            <p data-runner-card-copy hidden>I enjoy logical problem-solving and want to strengthen my programming skills alongside mathematics.</p>
+          </article>
+          <article class="runner-card is-locked" data-runner-card data-unlock-points="30" data-unlock-distance="900">
+            <span class="runner-card-state" data-runner-card-state>Locked · 30 points or 900 m</span>
+            <h4>Card 2</h4>
+            <p data-runner-card-copy hidden>Building logic gates and programming an EV3 robot helped me connect code with real hardware.</p>
+          </article>
+          <article class="runner-card is-locked" data-runner-card data-unlock-points="45" data-unlock-distance="1400">
+            <span class="runner-card-state" data-runner-card-state>Locked · 45 points or 1,400 m</span>
+            <h4>Card 3</h4>
+            <p data-runner-card-copy hidden>Anime, animated films, retro music, and drawing all give me ideas and ways to express them.</p>
+          </article>
+          <article class="runner-card is-locked" data-runner-card data-unlock-points="60" data-unlock-distance="2000">
+            <span class="runner-card-state" data-runner-card-state>Locked · 60 points or 2,000 m</span>
+            <h4>Card 4</h4>
+            <p data-runner-card-copy hidden>I want to learn Java and JavaScript, explore new interests, and make the most of university life.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Portfolio by Nigar Jafarli</span>
+    <a class="github-footer-link" href="https://github.com/NigarC08/nigar27" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.5-1.3-1.27-1.65-1.27-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.44.11-2.99 0 0 .94-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.14-1.46 3.08-1.16 3.08-1.16.61 1.55.23 2.71.11 2.99.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.06.76 2.14v3.15c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+      <span>GitHub repository</span>
+    </a>
+  </footer>
+</body>
+</html>
