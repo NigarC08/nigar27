@@ -7,14 +7,14 @@ A small, responsive portfolio for sharing Nigar's interests, projects, universit
 ## Pages
 
 - `index.html` — Home introduction with Nigar's circular portrait and links to the About and Projects pages.
-- `about.html` — Interests, a small photo, a compact skills card, personal introduction, and the interactive Logic Trail.
+- `about.html` — Interests, a small photo, a compact skills card, personal introduction, and the interactive runner game.
 - `projects.html` — Portfolio website, Hour of Code and AI outreach, and robotics/digital logic work.
 - `memories.html` — Notes on workshop, robotics, and portfolio milestones.
 - `contact.html` — GitHub profile and repository links; no email address is published.
 
 ## Interactive details
 
-The About page includes a three-question logic game. Start or reset it with the button, select answers by clicking or pressing `1`, `2`, or `3`, then follow the prompts to see your score. The Home profile and action buttons animate into view; motion is reduced when the visitor's operating system requests reduced motion.
+The About page includes an interactive runner game powered by `about-runner.js`. Start or reset it with the button, move between lanes to avoid obstacles and track your score. The Home profile and action buttons animate into view; motion is reduced when the visitor's operating system requests reduced motion.
 
 ## Images
 
@@ -41,6 +41,5 @@ info_p4/
 ├── memories.html
 ├── projects.html
 └── README.md
-```
 
 The site is static and can be hosted directly with GitHub Pages. No build step or dependency installation is required.
